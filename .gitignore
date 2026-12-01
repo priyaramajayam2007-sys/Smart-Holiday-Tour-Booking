@@ -1,0 +1,28 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.local
+*.secret
+
+# Java build outputs & artifacts
+bin/
+*.class
+*.jar
+*.war
+*.ear
+
+# Logs & temporary files
+*.log
+logs/
+*.tmp
+*.bak
+*.swp
+
+# Eclipse machine-specific & workspace files
+.settings/
+.classpath
+
+# OS generated files
+.DS_Store
+Thumbs.db
